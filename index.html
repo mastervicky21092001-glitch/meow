@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<!-- saved from url=(0296)https://assets-persist.lovart.ai/agent_images/9b418566-7ebc-4adc-a6a9-800ecfce5076.html?_gl=1*46di1u*_gcl_aw*R0NMLjE3NTYwMTYwNjcuQ2owS0NRand6YVhGQmhEbEFSSXNBRlB2LXU5QUw2Y1B1ZHc1YTVtQjdqQWJ4bDRLeU4xVXhId0ZJMDVfT0VYTkZCOGJmWjJwamxydFUyNGFBbDBFRUFMd193Y0I.*_gcl_au*MzAyMTUyMzMxLjE3NTYwMTU4NjM.#about -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Resume</title>
+    <link href="./Professional Resume_files/remixicon.min.css" rel="stylesheet">
+    <style>
+        @font-face {
+            font-family: 'AlibabaSans';
+            src: url('https://assets-persist.lovart.ai/agent-static-assets/AlibabaSans-Regular.otf') format('opentype');
+            font-weight: normal;
+            font-style: normal;
+        }
+        
+        @font-face {
+            font-family: 'AlibabaSans';
+            src: url('https://assets-persist.lovart.ai/agent-static-assets/AlibabaSans-Medium.otf') format('opentype');
+            font-weight: 500;
+            font-style: normal;
+        }
+        
+        @font-face {
+            font-family: 'AlibabaSans';
+            src: url('https://assets-persist.lovart.ai/agent-static-assets/Alibaba-PuHuiTi-Bold.otf') format('opentype');
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'AlibabaSans', sans-serif;
+            background-color: #121212;
+            color: #f5f5f5;
+            line-height: 1.6;
+            width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #333;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #246BFD;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            color: #f5f5f5;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #246BFD;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        .about-section {
+            display: flex;
+            margin-bottom: 60px;
+            background-color: #1a1a1a;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            position: relative;
+        }
+
+        .about-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(36, 107, 253, 0.1), rgba(255, 185, 56, 0.1));
+            z-index: 0;
+        }
+
+        .about-content {
+            padding: 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-title {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #246BFD;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background-color: #FFB938;
+        }
+
+        .about-text {
+            font-size: 18px;
+            margin-bottom: 30px;
+            max-width: 800px;
+        }
+
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            background-color: #246BFD;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .download-btn:hover {
+            background-color: #1a56d6;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(36, 107, 253, 0.4);
+        }
+
+        .download-btn i {
+            margin-right: 10px;
+        }
+
+        .timeline-container {
+            display: flex;
+            margin-top: 60px;
+        }
+
+        .timeline {
+            position: relative;
+            width: 30px;
+            margin-right: 30px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 100%;
+            background-color: #333;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background-color: #246BFD;
+            z-index: 2;
+        }
+
+        .timeline-dot.education {
+            background-color: #FFB938;
+        }
+
+        .timeline-content {
+            flex: 1;
+        }
+
+        .experience-section, .education-section {
+            margin-bottom: 60px;
+        }
+
+        .experience-item, .education-item {
+            background-color: #1a1a1a;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            border-left: 4px solid #246BFD;
+        }
+
+        .education-item {
+            border-left: 4px solid #FFB938;
+        }
+
+        .experience-item:hover, .education-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        .item-title {
+            font-size: 22px;
+            font-weight: bold;
+            color: #f5f5f5;
+        }
+
+        .item-subtitle {
+            font-size: 18px;
+            color: #246BFD;
+            margin-bottom: 10px;
+        }
+
+        .education-item .item-subtitle {
+            color: #FFB938;
+        }
+
+        .item-date {
+            font-size: 16px;
+            color: #999;
+            background-color: rgba(36, 107, 253, 0.1);
+            padding: 5px 12px;
+            border-radius: 20px;
+        }
+
+        .education-item .item-date {
+            background-color: rgba(255, 185, 56, 0.1);
+        }
+
+        .item-description {
+            font-size: 16px;
+            color: #ccc;
+        }
+
+        .skills-section {
+            margin-bottom: 60px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .skill-category {
+            background-color: #1a1a1a;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .skill-category-title {
+            font-size: 22px;
+            margin-bottom: 20px;
+            color: #246BFD;
+        }
+
+        .skill-item {
+            margin-bottom: 15px;
+        }
+
+        .skill-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+
+        .skill-name {
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        .skill-percentage {
+            color: #FFB938;
+        }
+
+        .progress-bar {
+            height: 8px;
+            background-color: #333;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .progress {
+            height: 100%;
+            background: linear-gradient(90deg, #246BFD, #1a56d6);
+            border-radius: 4px;
+        }
+
+        .contact-section {
+            background-color: #1a1a1a;
+            border-radius: 15px;
+            padding: 40px;
+            margin-top: 60px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(36, 107, 253, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            color: #246BFD;
+        }
+
+        .contact-text {
+            font-size: 16px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 60px;
+            border-top: 1px solid #333;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Ligman Sense</div>
+        <nav>
+            <ul>
+                <li><a href="https://assets-persist.lovart.ai/agent_images/9b418566-7ebc-4adc-a6a9-800ecfce5076.html?_gl=1*46di1u*_gcl_aw*R0NMLjE3NTYwMTYwNjcuQ2owS0NRand6YVhGQmhEbEFSSXNBRlB2LXU5QUw2Y1B1ZHc1YTVtQjdqQWJ4bDRLeU4xVXhId0ZJMDVfT0VYTkZCOGJmWjJwamxydFUyNGFBbDBFRUFMd193Y0I.*_gcl_au*MzAyMTUyMzMxLjE3NTYwMTU4NjM.#about">About</a></li>
+                <li><a href="https://assets-persist.lovart.ai/agent_images/9b418566-7ebc-4adc-a6a9-800ecfce5076.html?_gl=1*46di1u*_gcl_aw*R0NMLjE3NTYwMTYwNjcuQ2owS0NRand6YVhGQmhEbEFSSXNBRlB2LXU5QUw2Y1B1ZHc1YTVtQjdqQWJ4bDRLeU4xVXhId0ZJMDVfT0VYTkZCOGJmWjJwamxydFUyNGFBbDBFRUFMd193Y0I.*_gcl_au*MzAyMTUyMzMxLjE3NTYwMTU4NjM.#experience">Experience</a></li>
+                <li><a href="https://assets-persist.lovart.ai/agent_images/9b418566-7ebc-4adc-a6a9-800ecfce5076.html?_gl=1*46di1u*_gcl_aw*R0NMLjE3NTYwMTYwNjcuQ2owS0NRand6YVhGQmhEbEFSSXNBRlB2LXU5QUw2Y1B1ZHc1YTVtQjdqQWJ4bDRLeU4xVXhId0ZJMDVfT0VYTkZCOGJmWjJwamxydFUyNGFBbDBFRUFMd193Y0I.*_gcl_au*MzAyMTUyMzMxLjE3NTYwMTU4NjM.#education">Education</a></li>
+                <li><a href="https://assets-persist.lovart.ai/agent_images/9b418566-7ebc-4adc-a6a9-800ecfce5076.html?_gl=1*46di1u*_gcl_aw*R0NMLjE3NTYwMTYwNjcuQ2owS0NRand6YVhGQmhEbEFSSXNBRlB2LXU5QUw2Y1B1ZHc1YTVtQjdqQWJ4bDRLeU4xVXhId0ZJMDVfT0VYTkZCOGJmWjJwamxydFUyNGFBbDBFRUFMd193Y0I.*_gcl_au*MzAyMTUyMzMxLjE3NTYwMTU4NjM.#skills">Skills</a></li>
+                <li><a href="https://assets-persist.lovart.ai/agent_images/9b418566-7ebc-4adc-a6a9-800ecfce5076.html?_gl=1*46di1u*_gcl_aw*R0NMLjE3NTYwMTYwNjcuQ2owS0NRand6YVhGQmhEbEFSSXNBRlB2LXU5QUw2Y1B1ZHc1YTVtQjdqQWJ4bDRLeU4xVXhId0ZJMDVfT0VYTkZCOGJmWjJwamxydFUyNGFBbDBFRUFMd193Y0I.*_gcl_au*MzAyMTUyMzMxLjE3NTYwMTU4NjM.#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section id="about" class="about-section">
+            <div class="about-content">
+                <h2 class="section-title">About Me</h2>
+                <p class="about-text">I'm Unemployed Guy, Porn Addict who loves to goon all day all night with no regret in life, with the knowelege gathered with gooning, I will seek life with new perspective, which allow me to fuck the life in 360 degree.</p>
+                <a href="https://assets-persist.lovart.ai/agent_images/9b418566-7ebc-4adc-a6a9-800ecfce5076.html?_gl=1*46di1u*_gcl_aw*R0NMLjE3NTYwMTYwNjcuQ2owS0NRand6YVhGQmhEbEFSSXNBRlB2LXU5QUw2Y1B1ZHc1YTVtQjdqQWJ4bDRLeU4xVXhId0ZJMDVfT0VYTkZCOGJmWjJwamxydFUyNGFBbDBFRUFMd193Y0I.*_gcl_au*MzAyMTUyMzMxLjE3NTYwMTU4NjM.#" class="download-btn">
+                    <i class="ri-download-line"></i>
+                    Download Resume PDF
+                </a>
+            </div>
+        </section>
+
+        <div class="timeline-container">
+            <div class="timeline">
+                <div class="timeline-dot" style="top: 40px;"></div>
+                <div class="timeline-dot" style="top: 230px;"></div>
+                <div class="timeline-dot" style="top: 420px;"></div>
+            </div>
+
+            <div class="timeline-content">
+                <section id="experience" class="experience-section">
+                    <h2 class="section-title">Experience</h2>
+                    
+                    <div class="experience-item">
+                        <div class="item-header">
+                            <h3 class="item-title">Professional Goonerr</h3>
+                            <span class="item-date">2021 - Present</span>
+                        </div>
+                        <h4 class="item-subtitle">Goony Nigga pvt, limited</h4>
+                        <p class="item-description">Led a team of 5 gooners in creating responsive web applications for porn clients. Implemented modern front-end frameworks and optimized performance, resulting in a 4k videos in load times. Collaborated with xnxx designers to implement intuitive user interfaces that increased user satisfaction by 35%.</p>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="item-header">
+                            <h3 class="item-title">olu Developer</h3>
+                            <span class="item-date">2019 - 2021</span>
+                        </div>
+                        <h4 class="item-subtitle">Olu mari Creations Agency</h4>
+                        <p class="item-description">Developed and maintained websites for various Pornsites across different porn industries. Created custom porn themes and plugins to meet specific user requirements. Collaborated with the design team to ensure pixel-perfect implementation of 4k porn videos.</p>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="item-header">
+                            <h3 class="item-title">Junior gooner</h3>
+                            <span class="item-date">2018 - 2019</span>
+                        </div>
+                        <h4 class="item-subtitle">sexSphere Inc.</h4>
+                        <p class="item-description">Assisted sex developers in building and testing pornsite applications. Gained hands-on experience with pornstars, fingering, rimjobs, and various positions. Participated in various videos and improved fucking practices based on feedback.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <div class="timeline-container">
+            <div class="timeline">
+                <div class="timeline-dot education" style="top: 40px;"></div>
+                <div class="timeline-dot education" style="top: 230px;"></div>
+            </div>
+
+            <div class="timeline-content">
+                <section id="education" class="education-section">
+                    <h2 class="section-title">Education</h2>
+                    
+                    <div class="education-item">
+                        <div class="item-header">
+                            <h3 class="item-title">Master of Chemistry</h3>
+                            <span class="item-date">2022 - 2025</span>
+                        </div>
+                        <h4 class="item-subtitle">University of GTN</h4>
+                        <p class="item-description">Specialized in Human-Computer Intercourse and porn Technologies. Completed thesis on "Optimizing porm User Experience in Progressive porn webite Applications". Graduated with honors and received the Dean's Award for Academic Excellence.</p>
+                    </div>
+
+                    <div class="education-item">
+                        <div class="item-header">
+                            <h3 class="item-title">Bachelor of Chemistry</h3>
+                            <span class="item-date">2019 - 2021</span>
+                        </div>
+                        <h4 class="item-subtitle">Madurai kamaraj University</h4>
+                        <p class="item-description">Focused on Porn development and sexual technologies. Participated in multiple orgies and sex competitions. Completed capstone project on porn platform development.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <section id="skills" class="skills-section">
+            <h2 class="section-title">Skills</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Technical Skills</h3>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Sex</span>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Rimjobs</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Blowjobs</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Communication</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Pornsite Management</span>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Professional Skills</h3>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">UI/UX Design for Pornsites</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Project Management</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Team Leadership</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Problem Solving</span>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Communication with pornstars</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">Contact Me</h2>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="ri-mail-line"></i>
+                    </div>
+                    <div class="contact-text">ligmansense@gmail.com</div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="ri-phone-line"></i>
+                    </div>
+                    <div class="contact-text">+91 8668074066</div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="ri-map-pin-line"></i>
+                    </div>
+                    <div class="contact-text">Chinalapatti,India</div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="ri-Instagram-box-fill"></i>
+                    </div>
+                    <div class="contact-text">instagram.com/ligman_sense/</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2025 Ligman_Sense. NO Rights Reserved so, Fuck you all nigga bastards.</p>
+    </footer>
+
+
+</body></html>
